@@ -1,1 +1,0 @@
-ADD elements of a structure composite diagram

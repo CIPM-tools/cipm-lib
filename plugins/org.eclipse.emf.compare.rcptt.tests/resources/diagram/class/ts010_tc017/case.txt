@@ -1,2 +1,0 @@
-** Multi-diagram case **
-UML

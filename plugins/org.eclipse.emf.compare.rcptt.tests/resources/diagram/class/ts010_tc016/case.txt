@@ -1,4 +1,0 @@
-** Multi-diagram cases **
-ECORE
-
-
