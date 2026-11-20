@@ -9,6 +9,7 @@
     <modules>
         <module>org.eclipse.emf.compare</module>
         <module>org.eclipse.emf.compare.uml2</module>
+        <module>org.eclipse.emf.compare.performance</module>
     </modules>
     <repositories>
         <repository>
