@@ -18,8 +18,6 @@ import java.net.URL;
 import java.util.Collections;
 import java.util.List;
 
-import org.eclipse.compare.ITypedElement;
-import org.eclipse.core.runtime.NullProgressMonitor;
 import org.eclipse.emf.common.notify.Notifier;
 import org.eclipse.emf.common.util.BasicMonitor;
 import org.eclipse.emf.common.util.EList;
@@ -30,14 +28,12 @@ import org.eclipse.emf.compare.Comparison;
 import org.eclipse.emf.compare.EMFCompare;
 import org.eclipse.emf.compare.conflict.MatchBasedConflictDetector;
 import org.eclipse.emf.compare.conflict.IConflictDetector;
-import org.eclipse.emf.compare.diagram.internal.CompareDiagramPostProcessor;
 import org.eclipse.emf.compare.diff.DefaultDiffEngine;
 import org.eclipse.emf.compare.diff.DiffBuilder;
 import org.eclipse.emf.compare.diff.IDiffEngine;
 import org.eclipse.emf.compare.diff.IDiffProcessor;
 import org.eclipse.emf.compare.equi.DefaultEquiEngine;
 import org.eclipse.emf.compare.equi.IEquiEngine;
-import org.eclipse.emf.compare.ide.ui.internal.logical.ComparisonScopeBuilder;
 import org.eclipse.emf.compare.match.DefaultMatchEngine;
 import org.eclipse.emf.compare.match.IMatchEngine;
 import org.eclipse.emf.compare.postprocessor.IPostProcessor;
@@ -113,11 +109,6 @@ public abstract class Data {
 		return resourceSet;
 	}
 
-	public void logicalModel(ITypedElement leftTypedElement, ITypedElement rightTypedElement) {
-		ComparisonScopeBuilder.create(null, leftTypedElement, rightTypedElement, null,
-				new NullProgressMonitor());
-	}
-
 	public Comparison match() {
 		return match(UseIdentifiers.ONLY);
 	}
@@ -154,11 +145,6 @@ public abstract class Data {
 	public void compare() {
 		final IComparisonScope scope = new DefaultComparisonScope(getLeft(), getRight(), getAncestor());
 		EMFCompare.builder().build().compare(scope);
-	}
-
-	public void postComparisonGMF() {
-		final IPostProcessor postProcessor = new CompareDiagramPostProcessor();
-		postProcessor.postComparison(comparison, new BasicMonitor());
 	}
 
 	public void postMatchUML() {

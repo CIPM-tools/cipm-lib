@@ -7,7 +7,7 @@
         <artifactId>emf-compare.parent</artifactId>
         <version>4.0.0-cipm-SNAPSHOT</version>
     </parent>
-    <artifactId>org.eclipse.emf.compare.uml</artifactId>
+    <artifactId>org.eclipse.emf.compare.uml2</artifactId>
     <build>
         <plugins>
             <plugin>

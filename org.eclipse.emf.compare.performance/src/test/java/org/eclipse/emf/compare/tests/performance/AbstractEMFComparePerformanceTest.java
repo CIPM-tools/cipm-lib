@@ -30,14 +30,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map.Entry;
 
-import org.eclipse.core.resources.IWorkspace;
-import org.eclipse.core.resources.IWorkspaceDescription;
-import org.eclipse.core.resources.ResourcesPlugin;
-import org.eclipse.core.runtime.preferences.IEclipsePreferences;
-import org.eclipse.core.runtime.preferences.InstanceScope;
-import org.eclipse.egit.core.Activator;
-import org.eclipse.egit.core.GitCorePreferences;
-import org.eclipse.emf.common.EMFPlugin;
 import org.eclipse.emf.common.util.EList;
 import org.eclipse.emf.ecore.EPackage;
 import org.eclipse.emf.ecore.resource.Resource;
@@ -123,27 +115,10 @@ public abstract class AbstractEMFComparePerformanceTest {
 
 	@BeforeClass
 	public static void setUp() throws Exception {
-		if (!EMFPlugin.IS_ECLIPSE_RUNNING) {
-			EPackage perf = PerformancePackage.eINSTANCE;
-			EPackage.Registry.INSTANCE.put(perf.getNsURI(), perf);
-			Resource.Factory.Registry.INSTANCE.getExtensionToFactoryMap().put("performance",
-					new XMIResourceFactoryImpl());
-
-		}
-
-		IEclipsePreferences eGitPreferences = InstanceScope.INSTANCE.getNode(Activator.getPluginId());
-		eGitPreferences.putBoolean(GitCorePreferences.core_autoShareProjects, false);
-
-		// Deactivate auto-building
-		IWorkspace workspace = ResourcesPlugin.getWorkspace();
-		if (workspace != null) {
-			IWorkspaceDescription desc = workspace.getDescription();
-			boolean isAutoBuilding = desc.isAutoBuilding();
-			if (isAutoBuilding == true) {
-				desc.setAutoBuilding(false);
-				workspace.setDescription(desc);
-			}
-		}
+		EPackage perf = PerformancePackage.eINSTANCE;
+		EPackage.Registry.INSTANCE.put(perf.getNsURI(), perf);
+		Resource.Factory.Registry.INSTANCE.getExtensionToFactoryMap().put("performance",
+				new XMIResourceFactoryImpl());
 
 		timestamp = new SimpleDateFormat("yyyy/MM/dd HH:mm:ss").format(new Date());
 		performance = new Performance("emf.compare.performance");

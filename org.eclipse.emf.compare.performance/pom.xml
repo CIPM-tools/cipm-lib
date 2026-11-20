@@ -16,6 +16,11 @@
         </dependency>
         <dependency>
             <groupId>tools.cipm</groupId>
+            <artifactId>org.eclipse.emf.compare.uml2</artifactId>
+            <version>${project.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>tools.cipm</groupId>
             <artifactId>fr.obeo.performance</artifactId>
             <version>${project.version}</version>
         </dependency>
@@ -42,6 +47,12 @@
         <dependency>
             <groupId>org.junit.vintage</groupId>
             <artifactId>junit-vintage-engine</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.eclipse.platform</groupId>
+            <artifactId>org.eclipse.core.runtime</artifactId>
+            <version>3.29.0</version>
             <scope>test</scope>
         </dependency>
     </dependencies>

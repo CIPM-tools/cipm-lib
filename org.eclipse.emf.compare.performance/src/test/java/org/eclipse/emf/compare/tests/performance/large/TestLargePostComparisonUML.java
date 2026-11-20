@@ -13,7 +13,6 @@ package org.eclipse.emf.compare.tests.performance.large;
 import java.io.IOException;
 
 import org.eclipse.emf.compare.tests.performance.AbstractEMFComparePerformanceTest;
-import org.eclipse.emf.compare.tests.performance.TestPostComparisonUML;
 import org.junit.FixMethodOrder;
 import org.junit.Test;
 import org.junit.runners.MethodSorters;
@@ -36,7 +35,7 @@ public class TestLargePostComparisonUML extends AbstractEMFComparePerformanceTes
 	 */
 	@Override
 	protected void setSUTName() {
-		getPerformance().getSystemUnderTest().setName(TestPostComparisonUML.class.getSimpleName());
+		getPerformance().getSystemUnderTest().setName(TestLargePostComparisonUML.class.getSimpleName());
 	}
 
 	@Test

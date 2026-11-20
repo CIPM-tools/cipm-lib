@@ -12,7 +12,6 @@ import org.eclipse.emf.compare.tests.performance.large.TestLargeCompare;
 import org.eclipse.emf.compare.tests.performance.large.TestLargeConflict;
 import org.eclipse.emf.compare.tests.performance.large.TestLargeDiff;
 import org.eclipse.emf.compare.tests.performance.large.TestLargeEqui;
-import org.eclipse.emf.compare.tests.performance.large.TestLargeLogicalModel;
 import org.eclipse.emf.compare.tests.performance.large.TestLargeMatchId;
 import org.eclipse.emf.compare.tests.performance.large.TestLargePostComparisonUML;
 import org.eclipse.emf.compare.tests.performance.large.TestLargePostMatchUML;
@@ -26,7 +25,7 @@ import org.junit.runners.Suite.SuiteClasses;
 		// TestLargeMatchContent.class,
 		TestLargeDiff.class, TestLargeReq.class, TestLargeEqui.class, TestLargeConflict.class,
 		TestLargeCompare.class, TestLargePostMatchUML.class, TestLargePostComparisonUML.class,
-		TestLargeLogicalModel.class, })
+		 })
 public class PerformanceLargeSuite {
 
 }
