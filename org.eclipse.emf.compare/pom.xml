@@ -86,6 +86,13 @@
             <groupId>org.eclipse.uml2</groupId>
             <artifactId>org.eclipse.uml2.uml</artifactId>
             <version>5.5.0.v20221116-1811</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.eclipse.platform</groupId>
+            <artifactId>org.eclipse.core.runtime</artifactId>
+            <version>3.29.0</version>
+            <scope>test</scope>
         </dependency>
     </dependencies>
 </project>

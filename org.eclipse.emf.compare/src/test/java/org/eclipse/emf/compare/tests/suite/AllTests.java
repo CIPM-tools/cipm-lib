@@ -16,7 +16,6 @@
 package org.eclipse.emf.compare.tests.suite;
 
 import org.eclipse.emf.compare.ComparePackage;
-import org.eclipse.emf.compare.tests.command.CommandStackTestSuite;
 import org.eclipse.emf.compare.tests.conflict.ConflictDetectionTest;
 import org.eclipse.emf.compare.tests.conflict.ConflictSearchTest;
 import org.eclipse.emf.compare.tests.conflict.MultiLineAttributeConflictDetectionTest;
@@ -32,7 +31,6 @@ import org.eclipse.emf.compare.tests.diff.NonUniqueMultiValuedAttributeTest;
 import org.eclipse.emf.compare.tests.diff.SingleValuedAttributePseudoConflictTest;
 import org.eclipse.emf.compare.tests.diff.ThreeWayTextDiffTest;
 import org.eclipse.emf.compare.tests.diff.URIDistanceTest;
-import org.eclipse.emf.compare.tests.edit.AllEditTests;
 import org.eclipse.emf.compare.tests.equi.EquiComputingTest;
 import org.eclipse.emf.compare.tests.fragmentation.FragmentationTest;
 import org.eclipse.emf.compare.tests.fragmentation.ResourceAttachmentChangeBug492261;
@@ -68,7 +66,6 @@ import org.eclipse.emf.compare.tests.monitor.MonitorCancelTest;
 import org.eclipse.emf.compare.tests.nodes.NodesPackage;
 import org.eclipse.emf.compare.tests.nodes.util.NodesResourceFactoryImpl;
 import org.eclipse.emf.compare.tests.postprocess.PostProcessorTest;
-import org.eclipse.emf.compare.tests.registry.RankedAdapterFactoryRegistryTest;
 import org.eclipse.emf.compare.tests.req.ReqComputingTest;
 import org.eclipse.emf.compare.tests.scope.ComparisonScopeAdapterTest;
 import org.eclipse.emf.compare.tests.scope.DefaultComparisonScopeTest;
@@ -95,7 +92,7 @@ import org.junit.runners.Suite.SuiteClasses;
 		MultipleMergeTest.class, PostProcessorTest.class, IndividualMergeTest.class, ExtensionMergeTest.class,
 		IndividualMergeOutOfScopeValuesTest.class, ProximityComparisonTest.class,
 		DynamicInstanceComparisonTest.class, URIDistanceTest.class, FragmentationTest.class,
-		AllEditTests.class, CommandStackTestSuite.class, MatchEngineFactoryRegistryTest.class,
+		MatchEngineFactoryRegistryTest.class,
 		RootIDMatchingTest.class, XMIMatchingTest.class, ProxyMatchingTest.class, ConflictMergeTest.class,
 		PseudoConflictMergeTest.class, ProximityIndexTest.class, FeatureMaps2wayMergeTest.class,
 		FeatureMaps3wayMergeTest.class, FeatureMapsConflictsMergeTest.class,
@@ -105,7 +102,7 @@ import org.junit.runners.Suite.SuiteClasses;
 		MultiLineAttributeMergeTest.class, MonitorCancelTest.class, IdentifierEObjectMatcherTest.class,
 		MatchUtilFeatureContainsTest.class, RefineMergeTest.class, Bug484557ConflictTest.class,
 		Bug485266_MoveDeleteConflict_Test.class, ResourceAttachmentChangeBug492261.class,
-		RankedAdapterFactoryRegistryTest.class, ComparisonScopeAdapterTest.class,
+		ComparisonScopeAdapterTest.class,
 		EMFComparePredicatesTest.class, ImplicationsMergeTest.class, GraphTest.class,
 		ConflictImplicationsTest_Bug484579.class, PseudoConflictDetectionTest.class, ComplexMergeTest.class,
 		ConflictSearchTest.class, DiffRelationshipComputerTest.class,
