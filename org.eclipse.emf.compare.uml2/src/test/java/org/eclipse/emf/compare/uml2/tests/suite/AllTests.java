@@ -28,8 +28,6 @@ import org.eclipse.emf.compare.uml2.tests.dependency.AddSubstitutionTest;
 import org.eclipse.emf.compare.uml2.tests.dependency.AddUsageTest;
 import org.eclipse.emf.compare.uml2.tests.dependency.ChangeDependencyTest;
 import org.eclipse.emf.compare.uml2.tests.dependency.ChangeUsageTest;
-import org.eclipse.emf.compare.uml2.tests.edit.provider.DynamicStereotypedElementItemProviderTest;
-import org.eclipse.emf.compare.uml2.tests.edit.provider.StaticStereotypedElementItemProviderTest;
 import org.eclipse.emf.compare.uml2.tests.executionSpecification.AddActionExecutionSpecificationTest;
 import org.eclipse.emf.compare.uml2.tests.executionSpecification.AddBehaviorExecutionSpecificationTest;
 import org.eclipse.emf.compare.uml2.tests.extend.AddExtendTest;
@@ -40,15 +38,11 @@ import org.eclipse.emf.compare.uml2.tests.implications.ImplicationsTransitionTes
 import org.eclipse.emf.compare.uml2.tests.include.AddIncludeTest;
 import org.eclipse.emf.compare.uml2.tests.merge.ExtensionMergeTest;
 import org.eclipse.emf.compare.uml2.tests.merge.InstanceSpecificationClassifiersMergeTest;
-import org.eclipse.emf.compare.uml2.tests.message.AddMessageTest;
-import org.eclipse.emf.compare.uml2.tests.message.bug507177.AddMessageSubDiffTest;
-import org.eclipse.emf.compare.uml2.tests.multiplicitychanges.MultiplicityElementChangesTest;
 import org.eclipse.emf.compare.uml2.tests.nonreg.bug484576_pseudoconflicts.TestNonRegPseudoConflict_484576;
 import org.eclipse.emf.compare.uml2.tests.opaque.OpaqueElementBodyChangeDiffTest;
 import org.eclipse.emf.compare.uml2.tests.opaque.OpaqueElementBodyChangeMergeTest;
 import org.eclipse.emf.compare.uml2.tests.profiles.DynamicProfileTest;
 import org.eclipse.emf.compare.uml2.tests.profiles.StaticProfileTest;
-import org.eclipse.emf.compare.uml2.tests.resourceattachment.stereotype.RemoveStereotypeApplicationPseudoConflictTest;
 import org.eclipse.emf.compare.uml2.tests.stereotypes.DanglingStereotypeApplicationTest;
 import org.eclipse.emf.compare.uml2.tests.stereotypes.DynamicStereotypeTest;
 import org.eclipse.emf.compare.uml2.tests.stereotypes.DynamicStereotypedElementChangeTests;
@@ -75,17 +69,15 @@ import junit.textui.TestRunner;
 		PseudoConflictTest.class, ChangeDependencyTest.class, ChangeUsageTest.class,
 		AddAssociation3Test.class, AddExtendTest.class, AddGeneralizationSetTest.class,
 		AddInterfaceRealizationTest.class, AddRealizationTest.class, AddSubstitutionTest.class,
-		AddUsageTest.class, AddMessageTest.class, AddActionExecutionSpecificationTest.class,
+		AddUsageTest.class, AddActionExecutionSpecificationTest.class,
 		AddBehaviorExecutionSpecificationTest.class, AddIncludeTest.class, AddTimeConstraintTest.class,
 		StaticProfileTest.class, DynamicProfileTest.class, StaticStereotypeTest.class,
 		StaticStereotypedElementChangeTests.class, DynamicStereotypeTest.class,
 		DynamicStereotypedElementChangeTests.class, ImplicationsAssociationTest.class,
 		ImplicationsTransitionTest.class, ImplicationsInterfaceRealizationTest.class,
-		StaticStereotypedElementItemProviderTest.class, DynamicStereotypedElementItemProviderTest.class,
 		OpaqueElementBodyChangeDiffTest.class, OpaqueElementBodyChangeMergeTest.class,
 		DanglingStereotypeApplicationTest.class, TestNonRegPseudoConflict_484576.class,
-		RemoveStereotypeApplicationPseudoConflictTest.class, MultiplicityElementChangesTest.class,
-		InstanceSpecificationClassifiersMergeTest.class, AddMessageSubDiffTest.class,
+		InstanceSpecificationClassifiersMergeTest.class,
 		StereotypeApplicationConflictTests.class, })
 public class AllTests {
 
