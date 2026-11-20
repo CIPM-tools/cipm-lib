@@ -8,6 +8,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>org.eclipse.emf.compare</module>
+        <module>org.eclipse.emf.compare.uml2</module>
     </modules>
     <repositories>
         <repository>
@@ -39,6 +40,11 @@
 				<type>pom</type>
 				<scope>import</scope>
 			</dependency>
+            <dependency>
+                <groupId>org.eclipse.uml2</groupId>
+                <artifactId>org.eclipse.uml2.uml</artifactId>
+                <version>5.5.0.v20221116-1811</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 </project>
