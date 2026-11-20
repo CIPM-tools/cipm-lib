@@ -45,7 +45,6 @@ import org.eclipse.emf.compare.ReferenceChange;
 import org.eclipse.emf.compare.internal.postprocessor.factories.IChangeFactory;
 import org.eclipse.emf.compare.postprocessor.IPostProcessor;
 import org.eclipse.emf.compare.uml2.internal.UMLCompareMessages;
-import org.eclipse.emf.compare.uml2.internal.UMLComparePlugin;
 import org.eclipse.emf.compare.uml2.internal.UMLDiff;
 import org.eclipse.emf.compare.uml2.internal.postprocessor.extension.UMLExtensionFactoryRegistry;
 import org.eclipse.emf.compare.uml2.internal.postprocessor.util.UMLCompareUtil;
@@ -190,7 +189,7 @@ public class UMLPostProcessor implements IPostProcessor {
 				message = UMLCompareMessages.getString("profile.definition.changed"); //$NON-NLS-1$
 			}
 
-			addDiagnostic(comparison, new BasicDiagnostic(Diagnostic.ERROR, UMLComparePlugin.PLUGIN_ID, 0,
+			addDiagnostic(comparison, new BasicDiagnostic(Diagnostic.ERROR, "uml2", 0,
 					message, new Object[] {}));
 
 			return false;
@@ -209,7 +208,7 @@ public class UMLPostProcessor implements IPostProcessor {
 	private void addDiagnostic(Comparison comparison, Diagnostic diagnostic) {
 		Diagnostic currentDiag = comparison.getDiagnostic();
 		if (currentDiag == null) {
-			comparison.setDiagnostic(new BasicDiagnostic(UMLComparePlugin.PLUGIN_ID, 0, null, new Object[0]));
+			comparison.setDiagnostic(new BasicDiagnostic("uml2", 0, null, new Object[0]));
 		}
 		((BasicDiagnostic)comparison.getDiagnostic()).merge(diagnostic);
 	}
